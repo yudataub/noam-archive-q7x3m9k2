@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "משפחת נעם תשפ״ז",
- "updated": "2026-11-29T07:51:21.659Z",
+ "updated": "2026-11-29T11:51:27.730Z",
  "messages": [
   {
    "id": "1a195b0743b5aa34",
@@ -5034,6 +5034,96 @@
      "size": "64KB",
      "type": "image/jpeg",
      "path": "media/2026-11/1a2264716782f23e_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a226fae544b80e6",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1795950299000,
+   "date": "2026-11-29",
+   "time": "13:04",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "163KB",
+     "type": "image/jpeg",
+     "path": "media/2026-11/1a226fae544b80e6_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a226fae3fc3860f",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1795950299000,
+   "date": "2026-11-29",
+   "time": "13:04",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "157KB",
+     "type": "image/jpeg",
+     "path": "media/2026-11/1a226fae3fc3860f_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a226fae1f45d974",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1795950299000,
+   "date": "2026-11-29",
+   "time": "13:04",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "195KB",
+     "type": "image/jpeg",
+     "path": "media/2026-11/1a226fae1f45d974_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a226fadc6ae106d",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1795950299000,
+   "date": "2026-11-29",
+   "time": "13:04",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "159KB",
+     "type": "image/jpeg",
+     "path": "media/2026-11/1a226fadc6ae106d_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a226fade42a303f",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1795950300000,
+   "date": "2026-11-29",
+   "time": "13:05",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "172KB",
+     "type": "image/jpeg",
+     "path": "media/2026-11/1a226fade42a303f_1.jpg",
      "skipped": ""
     }
    ],
