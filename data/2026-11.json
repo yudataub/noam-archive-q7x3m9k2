@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "משפחת נעם תשפ״ז",
- "updated": "2026-11-28T20:51:20.301Z",
+ "updated": "2026-11-29T05:51:22.352Z",
  "messages": [
   {
    "id": "1a195b0743b5aa34",
@@ -4963,6 +4963,62 @@
      "skipped": ""
     }
    ],
+   "drive": null
+  },
+  {
+   "id": "1a225aa3ae1e25e1",
+   "sender": "המנהלת אורלי אוחנה",
+   "text": "[מסמך]",
+   "ts": 1795928238000,
+   "date": "2026-11-29",
+   "time": "06:57",
+   "files": [
+    {
+     "name": "תכנון שבועי.docx",
+     "size": "24KB",
+     "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "path": "media/2026-11/1a225aa3ae1e25e1_1.docx",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a225aac2a283daa",
+   "sender": "המנהלת אורלי אוחנה",
+   "text": "[תמונה]",
+   "ts": 1795928272000,
+   "date": "2026-11-29",
+   "time": "06:57",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "482KB",
+     "type": "image/jpeg",
+     "path": "media/2026-11/1a225aac2a283daa_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a225aafd921110e",
+   "sender": "המנהלת אורלי אוחנה",
+   "text": "שבוע טוב ומבורך לכולנו❤️",
+   "ts": 1795928289000,
+   "date": "2026-11-29",
+   "time": "06:58",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a225da37adfa6b2",
+   "sender": "המורה אשר לב יונה",
+   "text": "בוקר טוב\nיש מערכת למחשבים השבוע?",
+   "ts": 1795931384000,
+   "date": "2026-11-29",
+   "time": "07:49",
+   "files": [],
    "drive": null
   }
  ]
