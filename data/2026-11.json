@@ -1,7 +1,7 @@
 {
  "month": "2026-11",
  "group": "משפחת נעם תשפ״ז",
- "updated": "2026-11-29T21:51:25.560Z",
+ "updated": "2026-11-30T06:51:19.191Z",
  "messages": [
   {
    "id": "1a195b0743b5aa34",
@@ -5469,6 +5469,24 @@
    "date": "2026-11-29",
    "time": "23:18",
    "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a22b1ed5b959efd",
+   "sender": "המורה אביטל אסרף",
+   "text": "[תמונה]",
+   "ts": 1796019766000,
+   "date": "2026-11-30",
+   "time": "08:22",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "61KB",
+     "type": "image/jpeg",
+     "path": "media/2026-11/1a22b1ed5b959efd_1.jpg",
+     "skipped": ""
+    }
+   ],
    "drive": null
   }
  ]
