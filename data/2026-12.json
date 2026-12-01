@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משפחת נעם תשפ״ז",
- "updated": "2026-12-01T06:51:19.228Z",
+ "updated": "2026-12-01T07:53:06.114Z",
  "messages": [
   {
    "id": "1a22ffa2cce21b53",
@@ -26,6 +26,450 @@
      "size": "166KB",
      "type": "image/jpeg",
      "path": "media/2026-12/1a23059b1c73767b_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a230617b2492899",
+   "sender": "המורה גולי סבג",
+   "text": "[וידאו]",
+   "ts": 1796108010000,
+   "date": "2026-12-01",
+   "time": "08:53",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "12.1MB",
+     "type": "video/mp4",
+     "path": "",
+     "skipped": "גדול מדי לארכיון"
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a23061ef2d7a174",
+   "sender": "המורה גולי סבג",
+   "text": "המחמ\"ד ירדנה אלון משתפת מה בית המקדש בשבילה. אפשר להקרין בסוף הלימוד. יום נפלא!",
+   "ts": 1796108049000,
+   "date": "2026-12-01",
+   "time": "08:54",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a2306b52a5220f9",
+   "sender": "המורה קרן אסולין",
+   "text": "[תמונה]",
+   "ts": 1796108663000,
+   "date": "2026-12-01",
+   "time": "09:04",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "252KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2306b52a5220f9_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2306b4e9be5c05",
+   "sender": "המורה קרן אסולין",
+   "text": "חברותות ג-ו",
+   "ts": 1796108663000,
+   "date": "2026-12-01",
+   "time": "09:04",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "263KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2306b4e9be5c05_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2306b4d84ec8c6",
+   "sender": "המורה קרן אסולין",
+   "text": "[תמונה]",
+   "ts": 1796108663000,
+   "date": "2026-12-01",
+   "time": "09:04",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "348KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2306b4d84ec8c6_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2306b4d4acd5c3",
+   "sender": "המורה קרן אסולין",
+   "text": "[תמונה]",
+   "ts": 1796108663000,
+   "date": "2026-12-01",
+   "time": "09:04",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "287KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2306b4d4acd5c3_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2306b542f46934",
+   "sender": "המורה קרן אסולין",
+   "text": "[תמונה]",
+   "ts": 1796108664000,
+   "date": "2026-12-01",
+   "time": "09:04",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "333KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2306b542f46934_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2306b8d4ca955c",
+   "sender": "המנהלת אורלי אוחנה",
+   "text": "תשלחו בבקשה תמונות",
+   "ts": 1796108680000,
+   "date": "2026-12-01",
+   "time": "09:04",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a2307869e7c01f3",
+   "sender": "המורה מלכה טרבלסי",
+   "text": "[תמונה]",
+   "ts": 1796109521000,
+   "date": "2026-12-01",
+   "time": "09:18",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "161KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2307869e7c01f3_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a23078a2d4d78fa",
+   "sender": "המורה מלכה טרבלסי",
+   "text": "[תמונה]",
+   "ts": 1796109537000,
+   "date": "2026-12-01",
+   "time": "09:18",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "215KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a23078a2d4d78fa_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a23078b96b4c8ca",
+   "sender": "המורה מלכה טרבלסי",
+   "text": "[תמונה]",
+   "ts": 1796109543000,
+   "date": "2026-12-01",
+   "time": "09:19",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "183KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a23078b96b4c8ca_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2307905ee4e303",
+   "sender": "המורה מלכה טרבלסי",
+   "text": "[תמונה]",
+   "ts": 1796109562000,
+   "date": "2026-12-01",
+   "time": "09:19",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "229KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2307905ee4e303_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a230793a4416f3f",
+   "sender": "המורה מלכה טרבלסי",
+   "text": "[תמונה]",
+   "ts": 1796109575000,
+   "date": "2026-12-01",
+   "time": "09:19",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "231KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a230793a4416f3f_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a23079731ef2e51",
+   "sender": "המורה מלכה טרבלסי",
+   "text": "[תמונה]",
+   "ts": 1796109590000,
+   "date": "2026-12-01",
+   "time": "09:19",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "191KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a23079731ef2e51_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2307b62aa77f7a",
+   "sender": "המורה קרן אסולין",
+   "text": "[תמונה]",
+   "ts": 1796109717000,
+   "date": "2026-12-01",
+   "time": "09:21",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "442KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2307b62aa77f7a_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2307b68516c01b",
+   "sender": "המורה קרן אסולין",
+   "text": "חברותות ב-ה",
+   "ts": 1796109718000,
+   "date": "2026-12-01",
+   "time": "09:21",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "385KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2307b68516c01b_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2307b6fb3f97bb",
+   "sender": "המורה קרן אסולין",
+   "text": "[תמונה]",
+   "ts": 1796109720000,
+   "date": "2026-12-01",
+   "time": "09:22",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "329KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2307b6fb3f97bb_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2307b750b52ee3",
+   "sender": "המורה קרן אסולין",
+   "text": "[תמונה]",
+   "ts": 1796109721000,
+   "date": "2026-12-01",
+   "time": "09:22",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "255KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2307b750b52ee3_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2307b72ce84217",
+   "sender": "המורה קרן אסולין",
+   "text": "[תמונה]",
+   "ts": 1796109721000,
+   "date": "2026-12-01",
+   "time": "09:22",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "476KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2307b72ce84217_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2307b7ac144a77",
+   "sender": "המורה קרן אסולין",
+   "text": "[תמונה]",
+   "ts": 1796109722000,
+   "date": "2026-12-01",
+   "time": "09:22",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "517KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2307b7ac144a77_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2307b85a68aba0",
+   "sender": "המורה קרן אסולין",
+   "text": "[תמונה]",
+   "ts": 1796109725000,
+   "date": "2026-12-01",
+   "time": "09:22",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "364KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2307b85a68aba0_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a230800d9817ce2",
+   "sender": "המורה למפ מיכל",
+   "text": "[תמונה]",
+   "ts": 1796110022000,
+   "date": "2026-12-01",
+   "time": "09:27",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "186KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a230800d9817ce2_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a23080e9747ebed",
+   "sender": "המורה למפ מיכל",
+   "text": "[תמונה]",
+   "ts": 1796110079000,
+   "date": "2026-12-01",
+   "time": "09:27",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "212KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a23080e9747ebed_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a23081039d6210a",
+   "sender": "המורה למפ מיכל",
+   "text": "חברותות בנות ג' ו'",
+   "ts": 1796110086000,
+   "date": "2026-12-01",
+   "time": "09:28",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a230840b4e04176",
+   "sender": "המורה למפ מיכל",
+   "text": "[תמונה]",
+   "ts": 1796110284000,
+   "date": "2026-12-01",
+   "time": "09:31",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "211KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a230840b4e04176_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a230885b88a1be1",
+   "sender": "המורה אביטל אסרף",
+   "text": "[תמונה]",
+   "ts": 1796110567000,
+   "date": "2026-12-01",
+   "time": "09:36",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "64KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a230885b88a1be1_1.jpg",
      "skipped": ""
     }
    ],
