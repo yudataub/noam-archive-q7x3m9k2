@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משפחת נעם תשפ״ז",
- "updated": "2026-12-01T08:55:18.114Z",
+ "updated": "2026-12-01T10:51:35.420Z",
  "messages": [
   {
    "id": "1a22ffa2cce21b53",
@@ -797,6 +797,142 @@
      "skipped": ""
     }
    ],
+   "drive": null
+  },
+  {
+   "id": "1a2312e8968611bb",
+   "sender": "המורה שרה עמור",
+   "text": "[תמונה]",
+   "ts": 1796121455000,
+   "date": "2026-12-01",
+   "time": "12:37",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "164KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2312e8968611bb_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2312e8757027ec",
+   "sender": "המורה שרה עמור",
+   "text": "[תמונה]",
+   "ts": 1796121455000,
+   "date": "2026-12-01",
+   "time": "12:37",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "200KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2312e8757027ec_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2312e84393c3cf",
+   "sender": "המורה שרה עמור",
+   "text": "[תמונה]",
+   "ts": 1796121455000,
+   "date": "2026-12-01",
+   "time": "12:37",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "180KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2312e84393c3cf_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2312e8c0968375",
+   "sender": "המורה שרה עמור",
+   "text": "[תמונה]",
+   "ts": 1796121456000,
+   "date": "2026-12-01",
+   "time": "12:37",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "142KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2312e8c0968375_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2312e8ad7cdb88",
+   "sender": "המורה שרה עמור",
+   "text": "[תמונה]",
+   "ts": 1796121456000,
+   "date": "2026-12-01",
+   "time": "12:37",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "185KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2312e8ad7cdb88_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2312ea9d226021",
+   "sender": "המורה שרה עמור",
+   "text": "[תמונה]",
+   "ts": 1796121465000,
+   "date": "2026-12-01",
+   "time": "12:37",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "207KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2312ea9d226021_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2312ead865862c",
+   "sender": "המורה שרה עמור",
+   "text": "[תמונה]",
+   "ts": 1796121466000,
+   "date": "2026-12-01",
+   "time": "12:37",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "173KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2312ead865862c_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2312ee3248c7d9",
+   "sender": "המורה שרה עמור",
+   "text": "פעילות ברמה\nהילדים בכיתה לשי ממש נהנו❤️",
+   "ts": 1796121480000,
+   "date": "2026-12-01",
+   "time": "12:38",
+   "files": [],
    "drive": null
   }
  ]
