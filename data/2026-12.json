@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משפחת נעם תשפ״ז",
- "updated": "2026-12-01T07:53:06.114Z",
+ "updated": "2026-12-01T08:55:18.114Z",
  "messages": [
   {
    "id": "1a22ffa2cce21b53",
@@ -470,6 +470,330 @@
      "size": "64KB",
      "type": "image/jpeg",
      "path": "media/2026-12/1a230885b88a1be1_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2309d94ea94683",
+   "sender": "המורה אורטל שירה זוהר",
+   "text": "[תמונה]",
+   "ts": 1796111953000,
+   "date": "2026-12-01",
+   "time": "09:59",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "161KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2309d94ea94683_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2309d8799dcfbe",
+   "sender": "המורה אורטל שירה זוהר",
+   "text": "[תמונה]",
+   "ts": 1796111953000,
+   "date": "2026-12-01",
+   "time": "09:59",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "164KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2309d8799dcfbe_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2309d84f08ff5b",
+   "sender": "המורה אורטל שירה זוהר",
+   "text": "[תמונה]",
+   "ts": 1796111953000,
+   "date": "2026-12-01",
+   "time": "09:59",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "153KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2309d84f08ff5b_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2309d8343a15db",
+   "sender": "המורה אורטל שירה זוהר",
+   "text": "[תמונה]",
+   "ts": 1796111953000,
+   "date": "2026-12-01",
+   "time": "09:59",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "158KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2309d8343a15db_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2309d81b301657",
+   "sender": "המורה אורטל שירה זוהר",
+   "text": "[תמונה]",
+   "ts": 1796111953000,
+   "date": "2026-12-01",
+   "time": "09:59",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "156KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2309d81b301657_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2309d7fa519e5c",
+   "sender": "המורה אורטל שירה זוהר",
+   "text": "ד2 וא2 החמודות",
+   "ts": 1796111953000,
+   "date": "2026-12-01",
+   "time": "09:59",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "152KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2309d7fa519e5c_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2309d9a987adba",
+   "sender": "המורה אורטל שירה זוהר",
+   "text": "[תמונה]",
+   "ts": 1796111954000,
+   "date": "2026-12-01",
+   "time": "09:59",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "166KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2309d9a987adba_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2309d94df43000",
+   "sender": "המורה אורטל שירה זוהר",
+   "text": "[תמונה]",
+   "ts": 1796111954000,
+   "date": "2026-12-01",
+   "time": "09:59",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "131KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2309d94df43000_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2309d9325714dc",
+   "sender": "המורה אורטל שירה זוהר",
+   "text": "[תמונה]",
+   "ts": 1796111954000,
+   "date": "2026-12-01",
+   "time": "09:59",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "166KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2309d9325714dc_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2309d8c8eea780",
+   "sender": "המורה אורטל שירה זוהר",
+   "text": "[תמונה]",
+   "ts": 1796111954000,
+   "date": "2026-12-01",
+   "time": "09:59",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "157KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2309d8c8eea780_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2309d883330494",
+   "sender": "המורה אורטל שירה זוהר",
+   "text": "[תמונה]",
+   "ts": 1796111954000,
+   "date": "2026-12-01",
+   "time": "09:59",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "159KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2309d883330494_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2309d859e2c2e5",
+   "sender": "המורה אורטל שירה זוהר",
+   "text": "[תמונה]",
+   "ts": 1796111954000,
+   "date": "2026-12-01",
+   "time": "09:59",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "108KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2309d859e2c2e5_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2309d9672eba44",
+   "sender": "המורה אורטל שירה זוהר",
+   "text": "[תמונה]",
+   "ts": 1796111955000,
+   "date": "2026-12-01",
+   "time": "09:59",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "184KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2309d9672eba44_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2309d91a0e0da0",
+   "sender": "המורה אורטל שירה זוהר",
+   "text": "[תמונה]",
+   "ts": 1796111955000,
+   "date": "2026-12-01",
+   "time": "09:59",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "149KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2309d91a0e0da0_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2309d8ef662752",
+   "sender": "המורה אורטל שירה זוהר",
+   "text": "[תמונה]",
+   "ts": 1796111955000,
+   "date": "2026-12-01",
+   "time": "09:59",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "132KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2309d8ef662752_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2309d8abdd7027",
+   "sender": "המורה אורטל שירה זוהר",
+   "text": "[תמונה]",
+   "ts": 1796111955000,
+   "date": "2026-12-01",
+   "time": "09:59",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "165KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2309d8abdd7027_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2309da174ecfa1",
+   "sender": "המורה אורטל שירה זוהר",
+   "text": "[תמונה]",
+   "ts": 1796111958000,
+   "date": "2026-12-01",
+   "time": "09:59",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "122KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2309da174ecfa1_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2309d9f6574a02",
+   "sender": "המורה אורטל שירה זוהר",
+   "text": "[תמונה]",
+   "ts": 1796111958000,
+   "date": "2026-12-01",
+   "time": "09:59",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "173KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2309d9f6574a02_1.jpg",
      "skipped": ""
     }
    ],
