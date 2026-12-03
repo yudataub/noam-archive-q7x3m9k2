@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משפחת נעם תשפ״ז",
- "updated": "2026-12-03T10:51:18.289Z",
+ "updated": "2026-12-03T11:51:23.056Z",
  "messages": [
   {
    "id": "1a22ffa2cce21b53",
@@ -1420,6 +1420,52 @@
    "ts": 1796292631000,
    "date": "2026-12-03",
    "time": "12:10",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a23b93dbf48a20f",
+   "sender": "המורה גולי סבג",
+   "text": "[תמונה]",
+   "ts": 1796295869000,
+   "date": "2026-12-03",
+   "time": "13:04",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "458KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a23b93dbf48a20f_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a23b93dda11b388",
+   "sender": "המורה גולי סבג",
+   "text": "[תמונה]",
+   "ts": 1796295870000,
+   "date": "2026-12-03",
+   "time": "13:04",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "457KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a23b93dda11b388_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a23b99fd1b49f72",
+   "sender": "המורה למפ מיכל",
+   "text": "פשוט וואוווווו תודה רבה רבה!!",
+   "ts": 1796296272000,
+   "date": "2026-12-03",
+   "time": "13:11",
    "files": [],
    "drive": null
   }
