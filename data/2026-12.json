@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משפחת נעם תשפ״ז",
- "updated": "2026-12-03T05:51:17.226Z",
+ "updated": "2026-12-03T06:51:19.221Z",
  "messages": [
   {
    "id": "1a22ffa2cce21b53",
@@ -1302,6 +1302,46 @@
    "ts": 1796276009000,
    "date": "2026-12-03",
    "time": "07:33",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a23a8c0143d4925",
+   "sender": "המורה הילה שמר",
+   "text": "הילה שמר is inviting you to a scheduled Zoom meeting.\r\n\r\nTopic: הילה שמר's Personal Meeting Room\r\n\r\nJoin Zoom Meeting\r\nhttps://edu-il.zoom.us/j/9477742923\r\n\r\nMeeting ID: 947 774 2923\r\nOne tap mobile\r\n+13602095623,,9477742923# US\r\n+13863475053,,9477742923# US\r\n\r\nJoin instructions\r\nhttps://edu-il.zoom.us/meetings/9477742923/invitations?signature=JPkCtNh2s7FAzL2iXVUePoRaiJ_f_b1UkEw2M3bKeYA",
+   "ts": 1796278579000,
+   "date": "2026-12-03",
+   "time": "08:16",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a23a8c5a8013857",
+   "sender": "המורה הילה שמר",
+   "text": "קישור לכיתות א'-ג' בנות",
+   "ts": 1796278603000,
+   "date": "2026-12-03",
+   "time": "08:16",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a23a90b44f4baa1",
+   "sender": "המורה מלכה טרבלסי",
+   "text": "https://edu-il.zoom.us/j/7543625621?pwd=QmthZ1dIbk9sQkxRekNmOGUxK0phZz09  קשור של   קשור לכיתות א ב ג בנים רננה",
+   "ts": 1796278888000,
+   "date": "2026-12-03",
+   "time": "08:21",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a23a91c7a201637",
+   "sender": "המורה מלכה טרבלסי",
+   "text": "https://edu-il.zoom.us/j/3963853883     קשור לשעה 12\n\nד ה' ו בנים מלכה",
+   "ts": 1796278958000,
+   "date": "2026-12-03",
+   "time": "08:22",
    "files": [],
    "drive": null
   }
