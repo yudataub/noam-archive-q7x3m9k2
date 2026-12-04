@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משפחת נעם תשפ״ז",
- "updated": "2026-12-04T10:51:18.486Z",
+ "updated": "2026-12-04T12:51:55.647Z",
  "messages": [
   {
    "id": "1a22ffa2cce21b53",
@@ -1740,6 +1740,332 @@
    "ts": 1796380283000,
    "date": "2026-12-04",
    "time": "12:31",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a240f411939a3e7",
+   "sender": "המורה רחל תהילה",
+   "text": "[וידאו]",
+   "ts": 1796386057000,
+   "date": "2026-12-04",
+   "time": "14:07",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "1.7MB",
+     "type": "video/mp4",
+     "path": "media/2026-12/1a240f411939a3e7_1.mp4",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a240f404126ac6d",
+   "sender": "המורה רחל תהילה",
+   "text": "[תמונה]",
+   "ts": 1796386057000,
+   "date": "2026-12-04",
+   "time": "14:07",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "212KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a240f404126ac6d_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a240f41976192ec",
+   "sender": "המורה רחל תהילה",
+   "text": "[תמונה]",
+   "ts": 1796386058000,
+   "date": "2026-12-04",
+   "time": "14:07",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "194KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a240f41976192ec_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a240f4174e47111",
+   "sender": "המורה רחל תהילה",
+   "text": "[תמונה]",
+   "ts": 1796386058000,
+   "date": "2026-12-04",
+   "time": "14:07",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "220KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a240f4174e47111_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a240f4151afd92e",
+   "sender": "המורה רחל תהילה",
+   "text": "[תמונה]",
+   "ts": 1796386058000,
+   "date": "2026-12-04",
+   "time": "14:07",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "199KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a240f4151afd92e_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a240f413cb7cb2b",
+   "sender": "המורה רחל תהילה",
+   "text": "[תמונה]",
+   "ts": 1796386058000,
+   "date": "2026-12-04",
+   "time": "14:07",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "192KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a240f413cb7cb2b_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a240f41179d7b4d",
+   "sender": "המורה רחל תהילה",
+   "text": "[תמונה]",
+   "ts": 1796386058000,
+   "date": "2026-12-04",
+   "time": "14:07",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "186KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a240f41179d7b4d_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a240f40d23d41de",
+   "sender": "המורה רחל תהילה",
+   "text": "[תמונה]",
+   "ts": 1796386058000,
+   "date": "2026-12-04",
+   "time": "14:07",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "220KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a240f40d23d41de_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a240f40d14b7fbb",
+   "sender": "המורה רחל תהילה",
+   "text": "[תמונה]",
+   "ts": 1796386058000,
+   "date": "2026-12-04",
+   "time": "14:07",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "205KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a240f40d14b7fbb_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a240f40b3ac7c0d",
+   "sender": "המורה רחל תהילה",
+   "text": "[תמונה]",
+   "ts": 1796386058000,
+   "date": "2026-12-04",
+   "time": "14:07",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "223KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a240f40b3ac7c0d_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a240f407d98efae",
+   "sender": "המורה רחל תהילה",
+   "text": "[תמונה]",
+   "ts": 1796386058000,
+   "date": "2026-12-04",
+   "time": "14:07",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "220KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a240f407d98efae_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a240f41d7145cfe",
+   "sender": "המורה רחל תהילה",
+   "text": "[תמונה]",
+   "ts": 1796386059000,
+   "date": "2026-12-04",
+   "time": "14:07",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "225KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a240f41d7145cfe_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a240f41aeeb0f7b",
+   "sender": "המורה רחל תהילה",
+   "text": "[תמונה]",
+   "ts": 1796386059000,
+   "date": "2026-12-04",
+   "time": "14:07",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "184KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a240f41aeeb0f7b_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a240f4413c19cbd",
+   "sender": "המורה מלכה טרבלסי",
+   "text": "אפשרי תמונות של הבנים בבקשה",
+   "ts": 1796386073000,
+   "date": "2026-12-04",
+   "time": "14:07",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a241058e3438111",
+   "sender": "המורה למפ מיכל",
+   "text": "תודה רבה לרב יהודה טאוב על חידון חנוכה מהנה  מוסיקלי חוויתי ומלמד מאוד",
+   "ts": 1796387207000,
+   "date": "2026-12-04",
+   "time": "14:26",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a24106e4bb19efc",
+   "sender": "המורה למפ מיכל",
+   "text": "[תמונה]",
+   "ts": 1796387295000,
+   "date": "2026-12-04",
+   "time": "14:28",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "70KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a24106e4bb19efc_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2410a4131aeffb",
+   "sender": "המורה מלכה טרבלסי",
+   "text": "ישר כח\nהחידות היו מיוחדת\nצבעוניות\nמעניינות\nוכל הילדים הראו ידעו רב\nישר כח",
+   "ts": 1796387515000,
+   "date": "2026-12-04",
+   "time": "14:31",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a2410afc6e878c1",
+   "sender": "המורה הילה שמר",
+   "text": "[וידאו]",
+   "ts": 1796387563000,
+   "date": "2026-12-04",
+   "time": "14:32",
+   "files": [],
+   "drive": {
+    "name": "וידאו.mp4",
+    "size": "48.7MB",
+    "url": "https://drive.google.com/file/d/1abXMIRARRZ0sgP7-LmNST7pn8UMxKDto/view?usp=drivesdk"
+   }
+  },
+  {
+   "id": "1a2410d034ed0b5a",
+   "sender": "המורה הילה שמר",
+   "text": "צוות יקר,\nתשלחו בבקשה לקבוצת ההורים.\nתודה רבה, חג אורים שמח ושבת שלום ומבורך❤️",
+   "ts": 1796387696000,
+   "date": "2026-12-04",
+   "time": "14:34",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a2411957edbffa4",
+   "sender": "המנהלת אורלי אוחנה",
+   "text": "הילה יקרה, תודה רבה על כל ההשקעה ❤️❤️",
+   "ts": 1796388503000,
+   "date": "2026-12-04",
+   "time": "14:48",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a24119ea707aa35",
+   "sender": "המורה הילה שמר",
+   "text": "באהבה רבה❤️♥️",
+   "ts": 1796388542000,
+   "date": "2026-12-04",
+   "time": "14:49",
    "files": [],
    "drive": null
   }
