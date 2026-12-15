@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משפחת נעם תשפ״ז",
- "updated": "2026-12-15T04:51:20.821Z",
+ "updated": "2026-12-15T06:51:20.735Z",
  "messages": [
   {
    "id": "1a22ffa2cce21b53",
@@ -2944,6 +2944,34 @@
    "ts": 1797307942000,
    "date": "2026-12-15",
    "time": "06:12",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a278609456a15cc",
+   "sender": "המורה הילה שמר",
+   "text": "[מסמך]",
+   "ts": 1797315920000,
+   "date": "2026-12-15",
+   "time": "08:25",
+   "files": [
+    {
+     "name": "עונג יום הולדת.pptx",
+     "size": "379KB",
+     "type": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+     "path": "media/2026-12/1a278609456a15cc_1.pptx",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a278619967e99f8",
+   "sender": "המורה הילה שמר",
+   "text": "צוות יקר בוקר טוב,\nבבקשה לשלוח עונג יום לחודש טבת אלי ולמלכה *עד הערב*.\nתודה רבה ויום נפלא❤️",
+   "ts": 1797315987000,
+   "date": "2026-12-15",
+   "time": "08:26",
    "files": [],
    "drive": null
   }
