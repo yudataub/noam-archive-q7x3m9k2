@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משפחת נעם תשפ״ז",
- "updated": "2026-12-15T08:51:21.232Z",
+ "updated": "2026-12-15T11:51:20.587Z",
  "messages": [
   {
    "id": "1a22ffa2cce21b53",
@@ -2988,6 +2988,42 @@
      "size": "64KB",
      "type": "image/jpeg",
      "path": "media/2026-12/1a278b2061098f34_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a27971116b97d87",
+   "sender": "המורה אורטל שירה זוהר",
+   "text": "למישהי נעלם במקרה?",
+   "ts": 1797333777000,
+   "date": "2026-12-15",
+   "time": "13:22",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "27KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a27971116b97d87_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a27984e6c1ff452",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1797335076000,
+   "date": "2026-12-15",
+   "time": "13:44",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "131KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a27984e6c1ff452_1.jpg",
      "skipped": ""
     }
    ],
