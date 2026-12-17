@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משפחת נעם תשפ״ז",
- "updated": "2026-12-17T06:51:19.451Z",
+ "updated": "2026-12-17T09:56:32.107Z",
  "messages": [
   {
    "id": "1a22ffa2cce21b53",
@@ -3381,6 +3381,80 @@
      "skipped": ""
     }
    ],
+   "drive": null
+  },
+  {
+   "id": "1a283091edaafd19",
+   "sender": "המורה אביטל אסרף",
+   "text": "[תמונה]",
+   "ts": 1797494737000,
+   "date": "2026-12-17",
+   "time": "10:05",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "290KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a283091edaafd19_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a283091dfe1508f",
+   "sender": "המורה אביטל אסרף",
+   "text": "[תמונה]",
+   "ts": 1797494737000,
+   "date": "2026-12-17",
+   "time": "10:05",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "351KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a283091dfe1508f_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2830922fe642e9",
+   "sender": "המורה אביטל אסרף",
+   "text": "[תמונה]",
+   "ts": 1797494738000,
+   "date": "2026-12-17",
+   "time": "10:05",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "368KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2830922fe642e9_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a28309d8126cea9",
+   "sender": "המורה למפ מיכל",
+   "text": "וואוו מהמם❤️",
+   "ts": 1797494786000,
+   "date": "2026-12-17",
+   "time": "10:06",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a28311665fe5986",
+   "sender": "המורה מלכה טרבלסי",
+   "text": "",
+   "ts": 1797495281000,
+   "date": "2026-12-17",
+   "time": "10:14",
+   "files": [],
    "drive": null
   }
  ]
