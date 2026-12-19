@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משפחת נעם תשפ״ז",
- "updated": "2026-12-19T17:51:24.846Z",
+ "updated": "2026-12-19T18:51:17.503Z",
  "messages": [
   {
    "id": "1a22ffa2cce21b53",
@@ -4004,6 +4004,36 @@
    "ts": 1797701331000,
    "date": "2026-12-19",
    "time": "19:28",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a28f7153901bd75",
+   "sender": "המורה הילה שמר",
+   "text": "https://drive.google.com/drive/folders/1VBU9aDDSXGpHOqId3h5Ei_wVbcgPoKFL",
+   "ts": 1797702891000,
+   "date": "2026-12-19",
+   "time": "19:54",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a28f71beb9b8f4c",
+   "sender": "המורה הילה שמר",
+   "text": "חומרים לעשרה בטבת לכל הכיתות❤️",
+   "ts": 1797702919000,
+   "date": "2026-12-19",
+   "time": "19:55",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a28f79ba6ee4ed1",
+   "sender": "הרב יהודה טאוב",
+   "text": "https://www.kol-toda.co.il/chagim/chanuka/#tp=tevet\nחומרים על עשרה בטבת לפי נושאים",
+   "ts": 1797703441000,
+   "date": "2026-12-19",
+   "time": "20:04",
    "files": [],
    "drive": null
   }
