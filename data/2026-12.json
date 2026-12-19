@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משפחת נעם תשפ״ז",
- "updated": "2026-12-19T16:51:23.316Z",
+ "updated": "2026-12-19T17:51:24.846Z",
  "messages": [
   {
    "id": "1a22ffa2cce21b53",
@@ -3928,6 +3928,82 @@
    "ts": 1797698003000,
    "date": "2026-12-19",
    "time": "18:33",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a28f37936d594b9",
+   "sender": "המורה למפ מיכל",
+   "text": "לכולם?",
+   "ts": 1797699107000,
+   "date": "2026-12-19",
+   "time": "18:51",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a28f58e75b30871",
+   "sender": "המנהלת אורלי אוחנה",
+   "text": "[מסמך]",
+   "ts": 1797701291000,
+   "date": "2026-12-19",
+   "time": "19:28",
+   "files": [
+    {
+     "name": "סיכום שבועי.docx",
+     "size": "13KB",
+     "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "path": "media/2026-12/1a28f58e75b30871_1.docx",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a28f591b81e4556",
+   "sender": "המנהלת אורלי אוחנה",
+   "text": "[מסמך]",
+   "ts": 1797701305000,
+   "date": "2026-12-19",
+   "time": "19:28",
+   "files": [
+    {
+     "name": "עשירי בטבת.docx",
+     "size": "13KB",
+     "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "path": "media/2026-12/1a28f591b81e4556_1.docx",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a28f59394a95a92",
+   "sender": "המנהלת אורלי אוחנה",
+   "text": "☝️שינוי במערכת.",
+   "ts": 1797701312000,
+   "date": "2026-12-19",
+   "time": "19:28",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a28f595441d245a",
+   "sender": "המנהלת אורלי אוחנה",
+   "text": "שבוע טוב ומבורך ❤️",
+   "ts": 1797701320000,
+   "date": "2026-12-19",
+   "time": "19:28",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a28f5986b66a423",
+   "sender": "המנהלת אורלי אוחנה",
+   "text": "[מדבקה]",
+   "ts": 1797701331000,
+   "date": "2026-12-19",
+   "time": "19:28",
    "files": [],
    "drive": null
   }
