@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משפחת נעם תשפ״ז",
- "updated": "2026-12-20T08:51:48.507Z",
+ "updated": "2026-12-20T09:51:17.205Z",
  "messages": [
   {
    "id": "1a22ffa2cce21b53",
@@ -4434,6 +4434,16 @@
     "size": "30.0MB",
     "url": "https://drive.google.com/file/d/1CYDMPLAeuvJyKVSq_tWWyWjk7q1wWQ5h/view?usp=drivesdk"
    }
+  },
+  {
+   "id": "1a292d15a351d861",
+   "sender": "הרב יהודה טאוב",
+   "text": "מצורף לכולם החומר בהלכה לחודש טבת\nחילקתי גם לכולן דפים עם החומר\nוגם יש כאן את כל החומר עם חידונים על כל נושא\nוגם יש שפע מצגות ומשחקים לכל נושא\nhttps://www.kol-toda.co.il/halacha/tevet-tashpaz.html?v=4#g3",
+   "ts": 1797759518000,
+   "date": "2026-12-20",
+   "time": "11:38",
+   "files": [],
+   "drive": null
   }
  ]
 }
