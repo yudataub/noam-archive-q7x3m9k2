@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משפחת נעם תשפ״ז",
- "updated": "2026-12-20T07:51:18.822Z",
+ "updated": "2026-12-20T08:51:48.507Z",
  "messages": [
   {
    "id": "1a22ffa2cce21b53",
@@ -4172,6 +4172,268 @@
     }
    ],
    "drive": null
+  },
+  {
+   "id": "1a2927d31ec2054f",
+   "sender": "המורה שרה עמור",
+   "text": "[וידאו]",
+   "ts": 1797753998000,
+   "date": "2026-12-20",
+   "time": "10:06",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "4.9MB",
+     "type": "video/mp4",
+     "path": "",
+     "skipped": "גדול מדי לארכיון"
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2927e16fcec91d",
+   "sender": "המורה שרה עמור",
+   "text": "[וידאו]",
+   "ts": 1797754059000,
+   "date": "2026-12-20",
+   "time": "10:07",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "2.5MB",
+     "type": "video/mp4",
+     "path": "media/2026-12/1a2927e16fcec91d_1.mp4",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2927ff43653b8a",
+   "sender": "המורה שרה עמור",
+   "text": "[וידאו]",
+   "ts": 1797754184000,
+   "date": "2026-12-20",
+   "time": "10:09",
+   "files": [],
+   "drive": {
+    "name": "וידאו.mp4",
+    "size": "33.8MB",
+    "url": "https://drive.google.com/file/d/1lAnKMRump4uA_XEeFxZ9iuV8TZUNVhgl/view?usp=drivesdk"
+   }
+  },
+  {
+   "id": "1a292805162b8843",
+   "sender": "המורה שרה עמור",
+   "text": "[תמונה]",
+   "ts": 1797754207000,
+   "date": "2026-12-20",
+   "time": "10:10",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "170KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a292805162b8843_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a292805f7b7669a",
+   "sender": "המורה שרה עמור",
+   "text": "[תמונה]",
+   "ts": 1797754208000,
+   "date": "2026-12-20",
+   "time": "10:10",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "159KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a292805f7b7669a_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2928059bd440ea",
+   "sender": "המורה שרה עמור",
+   "text": "[תמונה]",
+   "ts": 1797754208000,
+   "date": "2026-12-20",
+   "time": "10:10",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "164KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2928059bd440ea_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2928055d66b1fa",
+   "sender": "המורה שרה עמור",
+   "text": "[תמונה]",
+   "ts": 1797754208000,
+   "date": "2026-12-20",
+   "time": "10:10",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "160KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2928055d66b1fa_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a29280541226942",
+   "sender": "המורה שרה עמור",
+   "text": "[תמונה]",
+   "ts": 1797754208000,
+   "date": "2026-12-20",
+   "time": "10:10",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "133KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a29280541226942_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2928052a902185",
+   "sender": "המורה שרה עמור",
+   "text": "[תמונה]",
+   "ts": 1797754208000,
+   "date": "2026-12-20",
+   "time": "10:10",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "158KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2928052a902185_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2928060b373a4f",
+   "sender": "המורה שרה עמור",
+   "text": "[תמונה]",
+   "ts": 1797754209000,
+   "date": "2026-12-20",
+   "time": "10:10",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "183KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2928060b373a4f_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a292805d34048a6",
+   "sender": "המורה שרה עמור",
+   "text": "[תמונה]",
+   "ts": 1797754209000,
+   "date": "2026-12-20",
+   "time": "10:10",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "189KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a292805d34048a6_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a292805ae03a51a",
+   "sender": "המורה שרה עמור",
+   "text": "[תמונה]",
+   "ts": 1797754209000,
+   "date": "2026-12-20",
+   "time": "10:10",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "163KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a292805ae03a51a_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a29280585070af6",
+   "sender": "המורה שרה עמור",
+   "text": "[תמונה]",
+   "ts": 1797754209000,
+   "date": "2026-12-20",
+   "time": "10:10",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "173KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a29280585070af6_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a292805794a2db0",
+   "sender": "המורה שרה עמור",
+   "text": "[תמונה]",
+   "ts": 1797754209000,
+   "date": "2026-12-20",
+   "time": "10:10",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "189KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a292805794a2db0_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2928063ecf9982",
+   "sender": "המורה שרה עמור",
+   "text": "[וידאו]",
+   "ts": 1797754211000,
+   "date": "2026-12-20",
+   "time": "10:10",
+   "files": [],
+   "drive": {
+    "name": "וידאו.mp4",
+    "size": "30.0MB",
+    "url": "https://drive.google.com/file/d/1CYDMPLAeuvJyKVSq_tWWyWjk7q1wWQ5h/view?usp=drivesdk"
+   }
   }
  ]
 }
