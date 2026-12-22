@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משפחת נעם תשפ״ז",
- "updated": "2026-12-22T07:51:16.964Z",
+ "updated": "2026-12-22T09:51:27.204Z",
  "messages": [
   {
    "id": "1a22ffa2cce21b53",
@@ -4892,6 +4892,54 @@
    "ts": 1797925265000,
    "date": "2026-12-22",
    "time": "09:41",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a29d0f8fb9fde87",
+   "sender": "המנהלת אורלי אוחנה",
+   "text": "[מסמך]",
+   "ts": 1797931366000,
+   "date": "2026-12-22",
+   "time": "11:22",
+   "files": [
+    {
+     "name": "מפת סיוע כיתתית.docx",
+     "size": "930KB",
+     "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "path": "media/2026-12/1a29d0f8fb9fde87_1.docx",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a29d1048c103347",
+   "sender": "המנהלת אורלי אוחנה",
+   "text": "מחנכות יקרות, לא לשכוח לשלוח אליי את קובץ המפה הכיתתית עד מוצ\"ש.",
+   "ts": 1797931415000,
+   "date": "2026-12-22",
+   "time": "11:23",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a29d19fe5bcdbc9",
+   "sender": "המנהלת אורלי אוחנה",
+   "text": "הדרכה למורים ומורות אודות הזנת הערכות לתעודות וממני אלייך- תתקיים  בתאריך 28.12 בשעה 15:00.\nהקישור מצורף:",
+   "ts": 1797932052000,
+   "date": "2026-12-22",
+   "time": "11:34",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a29d1a5d922845b",
+   "sender": "המנהלת אורלי אוחנה",
+   "text": "https://teams.microsoft.com/dl/launcher/launcher.html?url=%2F_%23%2Fmeet%2F3940031085524488%3Fp%3DcDkkTlQEk0eKgvDcsB%26anon%3Dtrue&type=meet&deeplinkId=c764e095-113c-49be-a0b8-2df5af5274ca&directDl=true&msLaunch=true&enableMobilePage=true&suppressPrompt=true",
+   "ts": 1797932075000,
+   "date": "2026-12-22",
+   "time": "11:34",
    "files": [],
    "drive": null
   }
