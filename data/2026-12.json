@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משפחת נעם תשפ״ז",
- "updated": "2026-12-23T11:51:22.234Z",
+ "updated": "2026-12-23T12:52:14.820Z",
  "messages": [
   {
    "id": "1a22ffa2cce21b53",
@@ -5083,6 +5083,324 @@
      "skipped": ""
     }
    ],
+   "drive": null
+  },
+  {
+   "id": "1a2a2e3b714929d3",
+   "sender": "המורה הילה שמר",
+   "text": "[וידאו]",
+   "ts": 1798029150000,
+   "date": "2026-12-23",
+   "time": "14:32",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "12.4MB",
+     "type": "video/mp4",
+     "path": "",
+     "skipped": "גדול מדי לארכיון"
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2a2e41b17be647",
+   "sender": "המורה הילה שמר",
+   "text": "כיתה ב'2 מברכות את הבת של אפרת לרפואה שלמה❤️",
+   "ts": 1798029182000,
+   "date": "2026-12-23",
+   "time": "14:33",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a2a2e5158af10ab",
+   "sender": "המורה חגית ריבר",
+   "text": "מקסימות ❤️❤️",
+   "ts": 1798029247000,
+   "date": "2026-12-23",
+   "time": "14:34",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a2a2ebab90bdf30",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1798029677000,
+   "date": "2026-12-23",
+   "time": "14:41",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "171KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2a2ebab90bdf30_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2a2eba9fd68dc1",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1798029677000,
+   "date": "2026-12-23",
+   "time": "14:41",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "168KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2a2eba9fd68dc1_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2a2eba94d315f5",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1798029677000,
+   "date": "2026-12-23",
+   "time": "14:41",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "85KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2a2eba94d315f5_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2a2ebcafd04c46",
+   "sender": "המורה הילה שמר",
+   "text": "[וידאו]",
+   "ts": 1798029678000,
+   "date": "2026-12-23",
+   "time": "14:41",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "8.4MB",
+     "type": "video/mp4",
+     "path": "",
+     "skipped": "גדול מדי לארכיון"
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2a2ebc5cf71a4b",
+   "sender": "המורה הילה שמר",
+   "text": "[וידאו]",
+   "ts": 1798029678000,
+   "date": "2026-12-23",
+   "time": "14:41",
+   "files": [
+    {
+     "name": "וידאו.mp4",
+     "size": "6.5MB",
+     "type": "video/mp4",
+     "path": "",
+     "skipped": "גדול מדי לארכיון"
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2a2ebbcf64a5ad",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1798029678000,
+   "date": "2026-12-23",
+   "time": "14:41",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "168KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2a2ebbcf64a5ad_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2a2ebba18b353a",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1798029678000,
+   "date": "2026-12-23",
+   "time": "14:41",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "120KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2a2ebba18b353a_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2a2ebb4cb29cde",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1798029678000,
+   "date": "2026-12-23",
+   "time": "14:41",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "98KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2a2ebb4cb29cde_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2a2ebb34b45bff",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1798029678000,
+   "date": "2026-12-23",
+   "time": "14:41",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "150KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2a2ebb34b45bff_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2a2ebb1132d928",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1798029678000,
+   "date": "2026-12-23",
+   "time": "14:41",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "148KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2a2ebb1132d928_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2a2ebaedb6ca3f",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1798029678000,
+   "date": "2026-12-23",
+   "time": "14:41",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "145KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2a2ebaedb6ca3f_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2a2ebadb1ea584",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1798029678000,
+   "date": "2026-12-23",
+   "time": "14:41",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "95KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2a2ebadb1ea584_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2a2ebbd5a9f7fe",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1798029679000,
+   "date": "2026-12-23",
+   "time": "14:41",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "128KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2a2ebbd5a9f7fe_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2a2ebb66fcd193",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1798029679000,
+   "date": "2026-12-23",
+   "time": "14:41",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "121KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2a2ebb66fcd193_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2a2ebbfe09c56a",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1798029680000,
+   "date": "2026-12-23",
+   "time": "14:41",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "108KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2a2ebbfe09c56a_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2a2ef278464eff",
+   "sender": "המורה הילה שמר",
+   "text": "מפגש עם הסופרת מנוחה פוקס! היה מפגש נפלא!\nתודה רבה ❤️",
+   "ts": 1798029906000,
+   "date": "2026-12-23",
+   "time": "14:45",
+   "files": [],
    "drive": null
   }
  ]
