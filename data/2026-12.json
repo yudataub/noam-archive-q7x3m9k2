@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משפחת נעם תשפ״ז",
- "updated": "2026-12-23T12:52:14.820Z",
+ "updated": "2026-12-23T13:51:18.319Z",
  "messages": [
   {
    "id": "1a22ffa2cce21b53",
@@ -5400,6 +5400,16 @@
    "ts": 1798029906000,
    "date": "2026-12-23",
    "time": "14:45",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a2a2f670dc5e6c0",
+   "sender": "המורה גולי סבג",
+   "text": "https://youtube.com/shorts/7g6OspcbkKY?si=CWCiHBmwAzDYMpNT",
+   "ts": 1798030384000,
+   "date": "2026-12-23",
+   "time": "14:53",
    "files": [],
    "drive": null
   }
