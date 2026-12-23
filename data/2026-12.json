@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משפחת נעם תשפ״ז",
- "updated": "2026-12-22T20:51:19.961Z",
+ "updated": "2026-12-23T05:51:21.338Z",
  "messages": [
   {
    "id": "1a22ffa2cce21b53",
@@ -4999,6 +4999,52 @@
    "date": "2026-12-22",
    "time": "22:05",
    "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a2a15d41b0b02bf",
+   "sender": "המורה חגית ריבר",
+   "text": "[תמונה]",
+   "ts": 1798003567000,
+   "date": "2026-12-23",
+   "time": "07:26",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "629KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2a15d41b0b02bf_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2a15e2743b42e9",
+   "sender": "המורה חגית ריבר",
+   "text": "צוות  יקר מורים יקרים !\nבבקשה\nתאמרו עם תלמידים פרק אחד\nלרפואת\nהשליחה המדהימה\nאלינור בת חגית\nרפואה שלמה\nאמן ואמן",
+   "ts": 1798003628000,
+   "date": "2026-12-23",
+   "time": "07:27",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a2a164bab8d9e19",
+   "sender": "המורה חגית ריבר",
+   "text": "https://new.tehilimyahad.com/mr.jsp?r=jDoyLMoAmIR",
+   "ts": 1798004059000,
+   "date": "2026-12-23",
+   "time": "07:34",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "101KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2a164bab8d9e19_1.jpg",
+     "skipped": ""
+    }
+   ],
    "drive": null
   }
  ]
