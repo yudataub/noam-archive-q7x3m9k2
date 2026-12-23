@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משפחת נעם תשפ״ז",
- "updated": "2026-12-23T13:51:18.319Z",
+ "updated": "2026-12-23T16:51:22.121Z",
  "messages": [
   {
    "id": "1a22ffa2cce21b53",
@@ -5411,6 +5411,42 @@
    "date": "2026-12-23",
    "time": "14:53",
    "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a2a3c499473fe3a",
+   "sender": "המורה מלכה אפטרגוט",
+   "text": "https://canva.link/r0m18zoa42sdipb\n*שבוע השפה העברית בחמ\"ד נעם קרית אתא!!*",
+   "ts": 1798043890000,
+   "date": "2026-12-23",
+   "time": "18:38",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "568KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2a3c499473fe3a_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2a3c4938a7ba17",
+   "sender": "המורה מלכה אפטרגוט",
+   "text": "[תמונה]",
+   "ts": 1798043891000,
+   "date": "2026-12-23",
+   "time": "18:38",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "528KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2a3c4938a7ba17_1.jpg",
+     "skipped": ""
+    }
+   ],
    "drive": null
   }
  ]
