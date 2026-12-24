@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משפחת נעם תשפ״ז",
- "updated": "2026-12-24T07:51:20.529Z",
+ "updated": "2026-12-24T12:51:18.519Z",
  "messages": [
   {
    "id": "1a22ffa2cce21b53",
@@ -5566,6 +5566,24 @@
      "size": "123KB",
      "type": "image/jpeg",
      "path": "media/2026-12/1a2a704d2f406c5b_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2a7f111a621867",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1798113916000,
+   "date": "2026-12-24",
+   "time": "14:05",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "127KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2a7f111a621867_1.jpg",
      "skipped": ""
     }
    ],
