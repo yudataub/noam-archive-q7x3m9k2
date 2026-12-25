@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משפחת נעם תשפ״ז",
- "updated": "2026-12-24T17:51:18.763Z",
+ "updated": "2026-12-25T10:51:31.182Z",
  "messages": [
   {
    "id": "1a22ffa2cce21b53",
@@ -5644,6 +5644,126 @@
    "ts": 1798134399000,
    "date": "2026-12-24",
    "time": "19:46",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a2acad17fd650fe",
+   "sender": "המורה אביטל אסרף",
+   "text": "[תמונה]",
+   "ts": 1798193350000,
+   "date": "2026-12-25",
+   "time": "12:09",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "52KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2acad17fd650fe_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2acad52bfb84a2",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1798193366000,
+   "date": "2026-12-25",
+   "time": "12:09",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "102KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2acad52bfb84a2_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2acad6b9d230e7",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1798193372000,
+   "date": "2026-12-25",
+   "time": "12:09",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "203KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2acad6b9d230e7_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2acad737b65d4c",
+   "sender": "המורה הילה שמר",
+   "text": "זה הצ'ופר ליום ההורים",
+   "ts": 1798193374000,
+   "date": "2026-12-25",
+   "time": "12:09",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a2acad7abb71b6c",
+   "sender": "המורה הילה שמר",
+   "text": "מוזמנים להגיע לכיתתי לקחת את הפלייר",
+   "ts": 1798193376000,
+   "date": "2026-12-25",
+   "time": "12:09",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a2acadb3252b87e",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1798193391000,
+   "date": "2026-12-25",
+   "time": "12:09",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "127KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2acadb3252b87e_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2acca1147fb877",
+   "sender": "המנהלת אורלי אוחנה",
+   "text": "[מסמך]",
+   "ts": 1798195248000,
+   "date": "2026-12-25",
+   "time": "12:40",
+   "files": [
+    {
+     "name": "הודעות חשובות-.docx",
+     "size": "12KB",
+     "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "path": "media/2026-12/1a2acca1147fb877_1.docx",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2acca54841d07d",
+   "sender": "המנהלת אורלי אוחנה",
+   "text": "[מדבקה]",
+   "ts": 1798195266000,
+   "date": "2026-12-25",
+   "time": "12:41",
    "files": [],
    "drive": null
   }
