@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משפחת נעם תשפ״ז",
- "updated": "2026-12-27T06:51:18.978Z",
+ "updated": "2026-12-27T08:51:22.155Z",
  "messages": [
   {
    "id": "1a22ffa2cce21b53",
@@ -5962,6 +5962,62 @@
      "size": "94KB",
      "type": "image/jpeg",
      "path": "media/2026-12/1a2b62ebaed512d7_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2b6943251f2327",
+   "sender": "המורה הילה שמר",
+   "text": "מי שעדיין לא לקחה את השלט. נא להגיע לכיתתי",
+   "ts": 1798359488000,
+   "date": "2026-12-27",
+   "time": "10:18",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a2b69459f1cf678",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1798359497000,
+   "date": "2026-12-27",
+   "time": "10:18",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "124KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2b69459f1cf678_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2b69480297da23",
+   "sender": "המורה הילה שמר",
+   "text": "האם זה שייך למישהו?",
+   "ts": 1798359508000,
+   "date": "2026-12-27",
+   "time": "10:18",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a2b6a76171a06fe",
+   "sender": "לבנה",
+   "text": "[תמונה]",
+   "ts": 1798360744000,
+   "date": "2026-12-27",
+   "time": "10:39",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "402KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2b6a76171a06fe_1.jpg",
      "skipped": ""
     }
    ],
