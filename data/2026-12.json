@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משפחת נעם תשפ״ז",
- "updated": "2026-12-28T17:53:08.201Z",
+ "updated": "2026-12-28T18:53:07.662Z",
  "messages": [
   {
    "id": "1a22ffa2cce21b53",
@@ -7196,6 +7196,448 @@
    "ts": 1798479295000,
    "date": "2026-12-28",
    "time": "19:34",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a2bddb025972a27",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1798481565000,
+   "date": "2026-12-28",
+   "time": "20:12",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "207KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2bddb025972a27_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2bddafff6a7217",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1798481565000,
+   "date": "2026-12-28",
+   "time": "20:12",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "151KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2bddafff6a7217_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2bddafeab6c8b5",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1798481565000,
+   "date": "2026-12-28",
+   "time": "20:12",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "186KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2bddafeab6c8b5_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2bddafe1c1c35b",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1798481565000,
+   "date": "2026-12-28",
+   "time": "20:12",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "173KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2bddafe1c1c35b_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2bddafc7503fc7",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1798481565000,
+   "date": "2026-12-28",
+   "time": "20:12",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "172KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2bddafc7503fc7_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2bddafad899907",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1798481565000,
+   "date": "2026-12-28",
+   "time": "20:12",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "180KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2bddafad899907_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2bddaf9b3b4421",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1798481565000,
+   "date": "2026-12-28",
+   "time": "20:12",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "203KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2bddaf9b3b4421_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2bddaf7870ce7f",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1798481565000,
+   "date": "2026-12-28",
+   "time": "20:12",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "190KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2bddaf7870ce7f_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2bddaf6c3cb433",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1798481565000,
+   "date": "2026-12-28",
+   "time": "20:12",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "137KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2bddaf6c3cb433_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2bddaf46cbcd8f",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1798481565000,
+   "date": "2026-12-28",
+   "time": "20:12",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "131KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2bddaf46cbcd8f_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2bddb0b1d68dca",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1798481566000,
+   "date": "2026-12-28",
+   "time": "20:12",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "122KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2bddb0b1d68dca_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2bddb081f6169e",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1798481566000,
+   "date": "2026-12-28",
+   "time": "20:12",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "203KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2bddb081f6169e_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2bddb077326c17",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1798481566000,
+   "date": "2026-12-28",
+   "time": "20:12",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "159KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2bddb077326c17_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2bddb05fd58bc6",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1798481566000,
+   "date": "2026-12-28",
+   "time": "20:12",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "154KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2bddb05fd58bc6_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2bddb001b86d16",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1798481566000,
+   "date": "2026-12-28",
+   "time": "20:12",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "201KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2bddb001b86d16_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2bddafbee78059",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1798481566000,
+   "date": "2026-12-28",
+   "time": "20:12",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "205KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2bddafbee78059_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2bddafaf5436ab",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1798481566000,
+   "date": "2026-12-28",
+   "time": "20:12",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "174KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2bddafaf5436ab_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2bddb0d8982957",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1798481567000,
+   "date": "2026-12-28",
+   "time": "20:12",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "196KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2bddb0d8982957_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2bddb0a1dcb4dd",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1798481567000,
+   "date": "2026-12-28",
+   "time": "20:12",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "192KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2bddb0a1dcb4dd_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2bddb09691346e",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1798481568000,
+   "date": "2026-12-28",
+   "time": "20:12",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "168KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2bddb09691346e_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2bddb14cb98d92",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1798481570000,
+   "date": "2026-12-28",
+   "time": "20:12",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "181KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2bddb14cb98d92_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2bddb12e2c3553",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1798481570000,
+   "date": "2026-12-28",
+   "time": "20:12",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "157KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2bddb12e2c3553_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2bddb11a527b88",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1798481570000,
+   "date": "2026-12-28",
+   "time": "20:12",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "142KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2bddb11a527b88_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2bddb1081f8df0",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1798481570000,
+   "date": "2026-12-28",
+   "time": "20:12",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "165KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2bddb1081f8df0_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2bdf919d3aeec0",
+   "sender": "המנהלת אורלי אוחנה",
+   "text": "צוות יקר,\nמחר בבוקר תתקיים ביקורת מערכת מטעם משרד החינוך.\nלא יהיה ניתן להכנס למזכירות ולחדרי עד השעה 10:00, אבקש לא לשלוח תלמידים כלל בשעות הללו.\nתודה רבה ❤️",
+   "ts": 1798483540000,
+   "date": "2026-12-28",
+   "time": "20:45",
    "files": [],
    "drive": null
   }
