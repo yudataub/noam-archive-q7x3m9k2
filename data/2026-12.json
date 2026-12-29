@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משפחת נעם תשפ״ז",
- "updated": "2026-12-29T15:51:17.368Z",
+ "updated": "2026-12-29T16:51:22.014Z",
  "messages": [
   {
    "id": "1a22ffa2cce21b53",
@@ -7850,6 +7850,44 @@
    "ts": 1798556530000,
    "date": "2026-12-29",
    "time": "17:02",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a2c280df1dd130e",
+   "sender": "המנהלת אורלי אוחנה",
+   "text": "☝️לקרוא היטב בבקשה",
+   "ts": 1798559551000,
+   "date": "2026-12-29",
+   "time": "17:52",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a2c295d6d752691",
+   "sender": "המנהלת אורלי אוחנה",
+   "text": "[מסמך]",
+   "ts": 1798560926000,
+   "date": "2026-12-29",
+   "time": "18:15",
+   "files": [
+    {
+     "name": "שינוי מערכת יום רביעי.docx",
+     "size": "13KB",
+     "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "path": "media/2026-12/1a2c295d6d752691_1.docx",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2c295dc90bffd8",
+   "sender": "המנהלת אורלי אוחנה",
+   "text": "☝️מעודכן",
+   "ts": 1798560927000,
+   "date": "2026-12-29",
+   "time": "18:15",
    "files": [],
    "drive": null
   }
