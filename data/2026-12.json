@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משפחת נעם תשפ״ז",
- "updated": "2026-12-29T07:51:19.611Z",
+ "updated": "2026-12-29T11:51:35.547Z",
  "messages": [
   {
    "id": "1a22ffa2cce21b53",
@@ -7657,6 +7657,180 @@
      "skipped": ""
     }
    ],
+   "drive": null
+  },
+  {
+   "id": "1a2c185b31001554",
+   "sender": "המנהלת אורלי אוחנה",
+   "text": "[תמונה]",
+   "ts": 1798543090000,
+   "date": "2026-12-29",
+   "time": "13:18",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "149KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2c185b31001554_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2c185b11aabbc4",
+   "sender": "המנהלת אורלי אוחנה",
+   "text": "[תמונה]",
+   "ts": 1798543090000,
+   "date": "2026-12-29",
+   "time": "13:18",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "130KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2c185b11aabbc4_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2c185aef543fd8",
+   "sender": "המנהלת אורלי אוחנה",
+   "text": "[תמונה]",
+   "ts": 1798543090000,
+   "date": "2026-12-29",
+   "time": "13:18",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "171KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2c185aef543fd8_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2c185ad1075b3c",
+   "sender": "המנהלת אורלי אוחנה",
+   "text": "[תמונה]",
+   "ts": 1798543090000,
+   "date": "2026-12-29",
+   "time": "13:18",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "139KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2c185ad1075b3c_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2c185aa9d0a2ce",
+   "sender": "המנהלת אורלי אוחנה",
+   "text": "[תמונה]",
+   "ts": 1798543090000,
+   "date": "2026-12-29",
+   "time": "13:18",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "250KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2c185aa9d0a2ce_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2c185babce3151",
+   "sender": "המנהלת אורלי אוחנה",
+   "text": "[תמונה]",
+   "ts": 1798543091000,
+   "date": "2026-12-29",
+   "time": "13:18",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "272KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2c185babce3151_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2c1867435bb747",
+   "sender": "המנהלת אורלי אוחנה",
+   "text": "מפגש מנהיגות צעירה בלשכת ראש העיר.\nתודה רבה לג'ולי היקרה שעשתה הכנה משמעותית וייחודית לתלמידים ❤️",
+   "ts": 1798543142000,
+   "date": "2026-12-29",
+   "time": "13:19",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a2c19178d2400d1",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1798543864000,
+   "date": "2026-12-29",
+   "time": "13:31",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "127KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2c19178d2400d1_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2c1919f5b83a30",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1798543873000,
+   "date": "2026-12-29",
+   "time": "13:31",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "126KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2c1919f5b83a30_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2c191c8718134b",
+   "sender": "המורה הילה שמר",
+   "text": "נא לשלוח להורים❤️",
+   "ts": 1798543884000,
+   "date": "2026-12-29",
+   "time": "13:31",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a2c1922484ff315",
+   "sender": "המורה הילה שמר",
+   "text": "המשימות נמצאות כעת בקלאסרום.",
+   "ts": 1798543908000,
+   "date": "2026-12-29",
+   "time": "13:31",
+   "files": [],
    "drive": null
   }
  ]
