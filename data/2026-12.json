@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משפחת נעם תשפ״ז",
- "updated": "2026-12-30T07:51:20.871Z",
+ "updated": "2026-12-30T11:51:20.995Z",
  "messages": [
   {
    "id": "1a22ffa2cce21b53",
@@ -7947,6 +7947,52 @@
      "skipped": ""
     }
    ],
+   "drive": null
+  },
+  {
+   "id": "1a2c6bd378587ba1",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1798630615000,
+   "date": "2026-12-30",
+   "time": "13:36",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "127KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2c6bd378587ba1_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2c6be561255c93",
+   "sender": "המורה הילה שמר",
+   "text": "[תמונה]",
+   "ts": 1798630688000,
+   "date": "2026-12-30",
+   "time": "13:38",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "125KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2c6be561255c93_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2c6bedadfe425b",
+   "sender": "המורה הילה שמר",
+   "text": "נא לשלוח להורים.\nהמשימות נמצאות בקלאסרום.",
+   "ts": 1798630723000,
+   "date": "2026-12-30",
+   "time": "13:38",
+   "files": [],
    "drive": null
   }
  ]
