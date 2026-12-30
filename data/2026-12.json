@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משפחת נעם תשפ״ז",
- "updated": "2026-12-30T17:51:19.128Z",
+ "updated": "2026-12-30T18:51:19.199Z",
  "messages": [
   {
    "id": "1a22ffa2cce21b53",
@@ -8315,6 +8315,24 @@
    "date": "2026-12-30",
    "time": "19:33",
    "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a2c81d67115fe99",
+   "sender": "המורה מלכה אפטרגוט",
+   "text": "[מסמך]",
+   "ts": 1798653694000,
+   "date": "2026-12-30",
+   "time": "20:01",
+   "files": [
+    {
+     "name": "יום חמישי ממ.docx",
+     "size": "12KB",
+     "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "path": "media/2026-12/1a2c81d67115fe99_1.docx",
+     "skipped": ""
+    }
+   ],
    "drive": null
   }
  ]
