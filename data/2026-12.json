@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משפחת נעם תשפ״ז",
- "updated": "2026-12-31T06:51:21.025Z",
+ "updated": "2026-12-31T07:51:21.005Z",
  "messages": [
   {
    "id": "1a22ffa2cce21b53",
@@ -8404,6 +8404,52 @@
      "size": "152KB",
      "type": "image/jpeg",
      "path": "media/2026-12/1a2cabc078b64f19_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2cae46ede73672",
+   "sender": "המורה גולי סבג",
+   "text": "*בוקר טוב!!!*\nהיום נפתחה החידה השבועית שלנו באתר...!\n\n`והנושא הפעם הוא...`\n*חיבור לעם ישראל!!*  שמאוד מאפיין את הרב צבי יהודה ואת הרב חנן פורת.\n\nאז חפשו מאחורי הציור,\n*פסוק הקשור לאהבת ישראל*\n\nhttps://lichyot-benoam.aviadelya.chatgpt.site/#riddles\n\nבהצלחה!!!",
+   "ts": 1798700292000,
+   "date": "2026-12-31",
+   "time": "08:58",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "122KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2cae46ede73672_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2cae470a84148e",
+   "sender": "המורה גולי סבג",
+   "text": "החידה השבועית..",
+   "ts": 1798700294000,
+   "date": "2026-12-31",
+   "time": "08:58",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a2cae98c05ceeba",
+   "sender": "המורה אביטל אסרף",
+   "text": "[תמונה]",
+   "ts": 1798700628000,
+   "date": "2026-12-31",
+   "time": "09:03",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "70KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2cae98c05ceeba_1.jpg",
      "skipped": ""
     }
    ],
