@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "group": "משפחת נעם תשפ״ז",
- "updated": "2026-12-30T20:51:23.361Z",
+ "updated": "2026-12-31T06:51:21.025Z",
  "messages": [
   {
    "id": "1a22ffa2cce21b53",
@@ -8358,6 +8358,52 @@
      "size": "2.0MB",
      "type": "image/jpeg",
      "path": "media/2026-12/1a2c88cda7a22283_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2cab764ee73137",
+   "sender": "המורה מלכה אפטרגוט",
+   "text": "[תמונה]",
+   "ts": 1798697341000,
+   "date": "2026-12-31",
+   "time": "08:09",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "122KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2cab764ee73137_1.jpg",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2cabbf16dab1fa",
+   "sender": "המורה חגית ריבר",
+   "text": "ליאם מויאל",
+   "ts": 1798697639000,
+   "date": "2026-12-31",
+   "time": "08:13",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a2cabc078b64f19",
+   "sender": "המורה חגית ריבר",
+   "text": "[תמונה]",
+   "ts": 1798697645000,
+   "date": "2026-12-31",
+   "time": "08:14",
+   "files": [
+    {
+     "name": "תמונה.jpg",
+     "size": "152KB",
+     "type": "image/jpeg",
+     "path": "media/2026-12/1a2cabc078b64f19_1.jpg",
      "skipped": ""
     }
    ],
