@@ -1,7 +1,7 @@
 {
  "month": "2027-01",
  "group": "משפחת נעם תשפ״ז",
- "updated": "2027-01-01T11:51:17.770Z",
+ "updated": "2027-01-01T12:51:20.068Z",
  "messages": [
   {
    "id": "1a2cfd49aa8e5e12",
@@ -134,6 +134,44 @@
    "ts": 1798802412000,
    "date": "2027-01-01",
    "time": "13:20",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a2d11f05b82bff2",
+   "sender": "המנהלת אורלי אוחנה",
+   "text": "[מסמך]",
+   "ts": 1798804797000,
+   "date": "2027-01-01",
+   "time": "13:59",
+   "files": [
+    {
+     "name": "שמות.docx",
+     "size": "15KB",
+     "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "path": "media/2027-01/1a2d11f05b82bff2_1.docx",
+     "skipped": ""
+    }
+   ],
+   "drive": null
+  },
+  {
+   "id": "1a2d11f17c2047ee",
+   "sender": "המנהלת אורלי אוחנה",
+   "text": "סיכום שבועי☝️",
+   "ts": 1798804802000,
+   "date": "2027-01-01",
+   "time": "14:00",
+   "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a2d11f64523d76e",
+   "sender": "המנהלת אורלי אוחנה",
+   "text": "[מדבקה]",
+   "ts": 1798804821000,
+   "date": "2027-01-01",
+   "time": "14:00",
    "files": [],
    "drive": null
   }
