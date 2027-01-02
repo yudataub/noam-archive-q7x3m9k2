@@ -1,7 +1,7 @@
 {
  "month": "2027-01",
  "group": "משפחת נעם תשפ״ז",
- "updated": "2027-01-02T18:51:18.287Z",
+ "updated": "2027-01-02T19:51:19.963Z",
  "messages": [
   {
    "id": "1a2cfd49aa8e5e12",
@@ -261,6 +261,24 @@
    "date": "2027-01-02",
    "time": "20:04",
    "files": [],
+   "drive": null
+  },
+  {
+   "id": "1a2d7dda15bc7715",
+   "sender": "המנהלת אורלי אוחנה",
+   "text": "[מסמך]",
+   "ts": 1798917953000,
+   "date": "2027-01-02",
+   "time": "21:25",
+   "files": [
+    {
+     "name": "יום א-שיחות אישיות.docx",
+     "size": "8KB",
+     "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "path": "media/2027-01/1a2d7dda15bc7715_1.docx",
+     "skipped": ""
+    }
+   ],
    "drive": null
   }
  ]
